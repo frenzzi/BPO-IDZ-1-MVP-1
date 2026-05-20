@@ -1,0 +1,14 @@
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\bin\Debug\net8.0\IDZ_1_MVP_1.exe
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\bin\Debug\net8.0\IDZ_1_MVP_1.deps.json
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\bin\Debug\net8.0\IDZ_1_MVP_1.runtimeconfig.json
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\bin\Debug\net8.0\IDZ_1_MVP_1.dll
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\bin\Debug\net8.0\IDZ_1_MVP_1.pdb
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\obj\Debug\net8.0\IDZ_1_MVP_1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\obj\Debug\net8.0\IDZ_1_MVP_1.AssemblyInfoInputs.cache
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\obj\Debug\net8.0\IDZ_1_MVP_1.AssemblyInfo.cs
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\obj\Debug\net8.0\IDZ_1_MVP_1.csproj.CoreCompileInputs.cache
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\obj\Debug\net8.0\IDZ_1_MVP_1.dll
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\obj\Debug\net8.0\refint\IDZ_1_MVP_1.dll
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\obj\Debug\net8.0\IDZ_1_MVP_1.pdb
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\obj\Debug\net8.0\IDZ_1_MVP_1.genruntimeconfig.cache
+C:\Users\Артём Павлюченко\Desktop\Учёба\УНИВЕР\Безопасность ПО\Практики\IDZ_1_MVP_1\obj\Debug\net8.0\ref\IDZ_1_MVP_1.dll
