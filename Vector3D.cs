@@ -34,17 +34,17 @@ namespace IDZ_1_MVP_1.Vector3D
             Console.WriteLine($"Вектор {this} создан");
         }
 
-        public override double GetLength() 
+        public override double GetLength()
             => Math.Sqrt(_x * _x + _y * _y + _z * _z);
 
-        public Vector3D Add(Vector3D otherVector) 
+        public Vector3D Add(Vector3D otherVector)
             => new Vector3D(_x + otherVector.X, _y + otherVector.Y, _z + otherVector.Z);
 
-        public Vector3D Sub(Vector3D otherVector) 
+        public Vector3D Sub(Vector3D otherVector)
             => new Vector3D(_x - otherVector.X, _y - otherVector.Y, _z - otherVector.Z);
 
-        public double Dot(Vector3D otherVector) 
-            => (_x*otherVector.X + _y*otherVector.Y + _z*otherVector.Z);
+        public double Dot(Vector3D otherVector)
+            => (_x * otherVector.X + _y * otherVector.Y + _z * otherVector.Z);
 
         public Vector3D Multi(double scalar)
             => new Vector3D(_x * scalar, _y * scalar, _z * scalar);
@@ -57,24 +57,47 @@ namespace IDZ_1_MVP_1.Vector3D
         public bool IsLonger(Vector3D otherVector)
             => GetLength() > otherVector.GetLength();
 
-        public override string ToString()    
+        public override string ToString()
             => $"{_x},{_y},{_z}";
 
         public static double[] ReadCoords()
         {
-            try
+            while (true)
             {
-                string[] coords = Console.ReadLine()!.Split(' ', StringSplitOptions.RemoveEmptyEntries);
-                return new double[]
+                Console.WriteLine("Введите координаты вектора(x, y, z): ");
+                string? input = Console.ReadLine();
+
+                if (string.IsNullOrWhiteSpace(input))
                 {
-                double.Parse(coords[0]),
-                double.Parse(coords[1]),
-                double.Parse(coords[2])
-                };
-            }
-            catch (Exception e)
-            {
-                throw new FormatException("Неверный формат ввода координат.", e);
+                    Console.WriteLine("Ошибка: пустая строка. Попробуйте снова.");
+                    continue;
+                }
+
+                string[] parts = input.Split(' ', StringSplitOptions.RemoveEmptyEntries);
+
+                if (parts.Length < 3)
+                {
+                    Console.WriteLine($"Ошибка: введено всего {parts.Length} значений. Нужно минимум 3 числа. Попробуйте снова.");
+                    continue;
+                }
+
+                double[] coords = new double[3];
+                bool isValidInput = true;
+
+                for (int i = 0; i < 3; i++)
+                {
+                    if (!double.TryParse(parts[i], out coords[i]))
+                    {
+                        Console.WriteLine($"Ошибка: '{parts[i]}' не является числом. Попробуйте снова.");
+                        isValidInput = false;
+                        break;
+                    }
+                }
+
+                if (isValidInput)
+                {
+                    return coords;
+                }
             }
         }
     }
@@ -98,7 +121,7 @@ namespace IDZ_1_MVP_1.Vector3D
 
             bool isRunning = true;
 
-            while(isRunning)
+            while (isRunning)
             {
                 Console.Clear();
 
@@ -115,7 +138,7 @@ namespace IDZ_1_MVP_1.Vector3D
                 Console.Write("Введите команду: ");
                 userInput = Console.ReadLine();
 
-                
+
 
                 switch (userInput)
                 {
@@ -174,7 +197,6 @@ namespace IDZ_1_MVP_1.Vector3D
 
         static Vector3D GetVector3D()
         {
-            Console.WriteLine("Введите координаты вектора(x, y, z): ");
             double[] coords = Vector3D.ReadCoords();
             Vector3D vector3D = new Vector3D(coords[0], coords[1], coords[2]);
             return vector3D;
